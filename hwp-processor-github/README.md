@@ -176,7 +176,7 @@ python scripts/hwp_extractor.py test_files/sample.hwp
 
 ## 👤 만든 사람
 
-- 자유스콜레 (Free Schole) - [@freeschole](https://github.com/freeschole)
+- 자유스콜레 (Free Schole) - [@ejang](https://github.com/ejang)
 
 ---
 
